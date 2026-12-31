@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ちるみゅー新春おみくじ 2027</title>
+
 <style>
 * { box-sizing: border-box; }
 
@@ -91,8 +93,14 @@ button {
 }
 
 @keyframes appear {
-  from { opacity: 0; transform: translateY(12px) scale(.96); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .fortune {
@@ -140,7 +148,7 @@ button {
 
   <div class="top">HAPPY NEW YEAR 2027</div>
 
-  <div class="illustration">🎍 🐎 🎍</div>
+  <div class="illustration">🎍 🐑 🎍</div>
 
   <h1>ちるみゅー<br>新春おみくじ</h1>
 
@@ -234,6 +242,7 @@ button {
 
     fortune.textContent = selected.name;
     message.textContent = selected.message;
+
     lucky.innerHTML =
       "✨ ラッキーアイテム： " + selected.item +
       "<br>🎨 ラッキーカラー： " + selected.color;
@@ -243,6 +252,7 @@ button {
     void result.offsetWidth;
 
     result.classList.add("show");
+
     result.scrollIntoView({
       behavior: "smooth",
       block: "nearest"
@@ -256,3 +266,5 @@ button {
 
 </body>
 </html>
+
+
